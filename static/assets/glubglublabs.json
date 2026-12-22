@@ -38,7 +38,7 @@
         },
         {
             "title": "Memememememe",
-            "short-desc": "Putting the memes in museums",
+            "short-desc": "Putting memes in museums",
             "long-desc": "We designed and deployed the digital interface for Adnan Aga's Narrative Laundry in the Media Majlis Museum at Northwestern Qatar. <br><br>The exhibit showcases the social power of memes in modern history.<br><br>Taking inspiration from the aesthetics of Windows 95, the audiovisual experience includes animated images, a very realistic voiceover by Gilbert Gottfried, live captions, and original background music.",
             "slug": "memememememe",
             "year": "2025",
@@ -363,6 +363,106 @@
             ],
             "gif": "bajablastgif.gif",
             "colour": "lightyellow"
+        },
+        {
+            "title": "The Confessional on Love",
+            "short-desc": "Surveying for Love in Central Park",
+            "long-desc": "Our friend and collaborator Andriana is all about love. <br><br>We had been discussing creating a version of this project for over a year, a continuation of her research photographing and interviewing subjects on the topic of love. Amongst all the technical conversations, a recurring question in our meetings was about how to prompt people to provide us with deep and considered answers. <br><br>In order to figure this out, our first iteration of this project was to do AB testing on potential prompts. We pulled some leftover components from previous projects (and even a broken bodega sign off the street that we fixed) and created a self-advertising suggestion box. Passerbyers were instructed to press a button, printing a custom form with space to write a response to the prompt, before depositing it in a collection box. <br><br>Over the three days we collected hundreds of submissions from New Yorkers and a full spectrum of responses.",
+            "year": "2026",
+            "client": "Andriana Mereuta",
+            "team": [
+                {
+                    "name": "tres",
+                    "role": "programming, procurement, direction",
+                    "link": "#crew"
+                },
+                {
+                    "name": "josh",
+                    "role": "fabrication, electrical, direction",
+                    "link": "#crew"
+                }
+            ],
+            "slug": "confessional",
+            "images": 7,
+            "videos": 2,
+            "links": [
+                {
+                    "title": "The Confessional on Love",
+                    "link": "https://www.instagram.com/theconfessionalonlove/"
+                }
+            ],
+            "gif": "confessionalgif.gif",
+            "colour": "lightyellow"
+        },
+        {
+            "title": "Figma Photo Booth",
+            "short-desc": "We let students take over our photobooth!",
+            "long-desc": "The Figma for Edu team reached out to us to build some photobooths for their student workshops and showcase in NYC. They wanted custom firmware which students could submit custom frame designs to, so attendees could decorate their photos with student designs at the showcase and take home a physical copy of their fellow student's work. <br><br>Attendees could also take their printouts to the Kiki & Bouba Craft Bar where they could customize their prints even further! <br><br>We designed a UI that could showcase up to 30+ designs, built in fast full-color printing, all wrapped up in an enclosure designed collaboratively with the Figma team that could be flatpacked and transported to site.",
+            "year": "2026",
+            "client": "Figma for Edu",
+            "team": [
+                {
+                    "name": "tres",
+                    "role": "software, electronics",
+                    "link": "#crew"
+                },
+                {
+                    "name": "josh",
+                    "role": "fabrication, install",
+                    "link": "#crew"
+                },
+                {
+                    "name": "Ray Wang",
+                    "role": "fabrication assist",
+                    "link": "https://raywang.studio"
+                },
+                {
+                    "name": "Connie Liu",
+                    "role": "ux design",
+                    "link": "https://www.connieliu.work"
+                }
+            ],
+            "slug": "figma",
+            "images": 6,
+            "videos": 0,
+            "links": [
+                {
+                    "title": "Event Recap - Figma Campus Leaders Instagram",
+                    "link": "https://www.instagram.com/reels/Df-5SbVsyOC/"
+                }
+            ],
+            "gif": "figmagif.gif",
+            "colour": "lightyellow"
+        },
+        {
+            "title": "Canon Creator Sculptures",
+            "short-desc": "Something big, bright, and drippy",
+            "long-desc": "Our friend Khalil reached out to us to build some sculptures for a series of promotional workshops run by Canon USA. <br><br>We settled on three concepts to highlight features (Open Gate aspect ratio, 120 fps) on the new EOS R6V: a water dropper, a motorized shadow making machine, and a series of frames creating a parallax effect. <br><br>All sets and sculptures were created in our 400sqft studio.",
+            "year": "2026",
+            "client": "Canon USA/Khalil Daterra",
+            "team": [
+                {
+                    "name": "tres",
+                    "role": "electronics, procurement",
+                    "link": "#crew"
+                },
+                {
+                    "name": "josh",
+                    "role": "mechnical engineering, fabrication",
+                    "link": "#crew"
+                },
+                {
+                    "name": "Ray Wang",
+                    "role": "fabrication assist, paint consultant",
+                    "link": "https://raywang.studio"
+                }
+            ],
+            "slug": "canon",
+            "images": 7,
+            "videos": 0,
+            "links": [],
+            "gif": "canongif.gif",
+            "colour": "lightyellow"
         }
     ],
     "home page": [
@@ -519,19 +619,6 @@
         "I don't get it - Gayle King"
     ],
     "drafts": [
-        {
-            "title": "The Love Oracle",
-            "short-desc": "AI encyclopedia for video oral history",
-            "long-desc": "What if you could ask questions to oral history? A new way to engage with video archives through RAG models and speculative design of public knowledge infrastructure. Using technology to archive, present, and educate. To make broad static media interactive and personal.",
-            "year": "2025",
-            "client": "Andriana Mereuta",
-            "team": [],
-            "slug": "loveoracle",
-            "images": 0,
-            "videos": 0,
-            "links": [],
-            "colour": "aquamarine"
-        },
         {
             "title": "Fishphrase",
             "short-desc": "Catchphrase, but it's a fish",
